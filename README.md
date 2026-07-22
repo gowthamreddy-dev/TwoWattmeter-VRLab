@@ -38,7 +38,7 @@ The project is built for training, education, and demonstration purposes — hel
 
 <div align="center">
 
-[![Watch the Demo](https://img.shields.io/badge/▶️_Watch_Demo_Video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/YOUR_VIDEO_ID)
+[![Watch the Demo](https://img.shields.io/badge/▶️_Watch_Demo_Video-https://drive.google.com/file/d/1mMe1Gq5ktO_TJ5Whl_c3wmdBImF0SvnB/view?usp=drive_link
 
 *Click above to watch the full walkthrough of Power Measurement VR in action*
 
