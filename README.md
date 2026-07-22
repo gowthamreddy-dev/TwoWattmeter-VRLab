@@ -38,13 +38,11 @@ The project is built for training, education, and demonstration purposes — hel
 
 <div align="center">
 
-[![Watch the Demo](https://img.shields.io/badge/▶️_Watch_Demo_Video-https://drive.google.com/file/d/1mMe1Gq5ktO_TJ5Whl_c3wmdBImF0SvnB/view?usp=drive_link
+[![Watch the Demo](https://img.shields.io/badge/▶️_Watch_Demo_Video-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1mMe1Gq5ktO_TJ5Whl_c3wmdBImF0SvnB/view?usp=drive_link)
 
 *Click above to watch the full walkthrough of Power Measurement VR in action*
 
 </div>
-
-> 🔧 *Replace `YOUR_VIDEO_ID` with your actual YouTube/Drive video link. If it's hosted on Google Drive instead, I can swap this badge for a Drive-style link — just share the demo video URL.*
 
 ---
 
@@ -66,12 +64,10 @@ The project is built for training, education, and demonstration purposes — hel
 
 | Category | Technology |
 |---|---|
-| Engine | Unity / Unreal Engine |
+| Engine | Unity |
 | Language | C# |
 | Platform | Oculus / Meta Quest / SteamVR |
 | Version Control | Git & GitHub |
-
-> 🔧 *Update this table to match your actual stack.*
 
 ---
 
@@ -80,7 +76,7 @@ The project is built for training, education, and demonstration purposes — hel
 ### Option 1 — Download Full Project
 1. Click the download badge above ⬆️
 2. Download the full project folder from Google Drive
-3. Extract and open in your VR development environment (e.g., Unity/Unreal)
+3. Open the extracted folder as a project in Unity Hub
 
 ### Option 2 — Clone via Git
 ```bash
